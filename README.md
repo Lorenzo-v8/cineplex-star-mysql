@@ -2,7 +2,7 @@
 
 Modelo físico de una base de datos relacional para la gestión de un complejo de cines: películas, géneros, salas, asientos, funciones, clientes, ventas de entradas y venta de productos de dulcería.
 
-Proyecto realizado para la materia **Gestión de Datos**.
+
 
 ## Qué incluye
 
